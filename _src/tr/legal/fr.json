@@ -49,7 +49,7 @@
     "37": "Tu achètes sans compte Hoppo. Nous ne relions pas ta commande à ton compte ni aux profils de tes enfants, et nous n'utilisons pas les détails de ta commande à des fins publicitaires. Nous conservons les justificatifs de commande aussi longtemps que le droit fiscal et comptable l'exige, puis nous les supprimons.",
     "38": "Statistiques d'utilisation",
     "39": "Nous collectons des statistiques d'utilisation via PostHog, hébergé dans l'Union européenne. Par exemple, nous comptons quels écrans sont ouverts et combien de missions sont enregistrées. Ces événements sont liés à un numéro de compte aléatoire, jamais à ton nom ni à ton adresse e-mail. Ils peuvent indiquer de quelle compétence ou de quelle grande étape un événement parle, et si un profil est une grossesse ou un enfant. Ils ne comprennent pas tes journaux, tes mesures, tes notes ni tes photos. L'appli n'utilise pas de cookies pour cela.",
-    "40": "Le site n'utilise pas de cookies et ne stocke rien sur ton appareil.",
+    "40": "Le site n'utilise pas de cookies et ne stocke rien sur ton appareil. PostHog, hébergé dans l'Union européenne, compte les visites du site sans cookies. Pour compter les visiteurs uniques, ses serveurs combinent l'adresse IP et les informations du navigateur avec une valeur secrète qui change chaque jour, et les transforment en un code irréversible. Ce code ne peut pas être reconverti en adresse IP, et les visites de jours différents ne peuvent pas être reliées entre elles.",
     "41": "Notifications",
     "42": "Les rappels de rendez-vous et de missions hebdomadaires sont programmés sur ton téléphone. Tu peux les désactiver dans l'appli ou dans les paramètres de ton téléphone.",
     "43": "Où sont stockées tes données",

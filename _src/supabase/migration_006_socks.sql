@@ -24,7 +24,7 @@ select
   c.stock, 10, 40, '{}'
 from (values
   (1,'sunny-yellow','Sunny yellow','#F5C842',7),
-  (2,'cream-white','Cream white','#F3EBDD',6),
+  (2,'cream-white','Pure white','#FAFAFA',6),
   (3,'sky-blue','Sky blue','#8EC5E8',8),
   (4,'rose-pink','Rose pink','#C2407A',7),
   (5,'green-and-white','Green and white','#8CCB8A',5),

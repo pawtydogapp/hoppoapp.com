@@ -49,7 +49,7 @@
     "37": "Kupujesz bez konta Hoppo. Nie łączymy twojego zamówienia z twoim kontem ani z profilami twoich dzieci i nie używamy danych z zamówienia do reklam. Przechowujemy dokumentację zamówień tak długo, jak wymaga tego prawo podatkowe i rachunkowe, a potem ją usuwamy.",
     "38": "Statystyki użytkowania",
     "39": "Zbieramy statystyki użytkowania przez PostHog, hostowany w Unii Europejskiej. Na przykład liczymy, które ekrany są otwierane i ile misji jest zapisywanych. Te zdarzenia są powiązane z losowym numerem konta, nigdy z twoim imieniem i nazwiskiem ani adresem e-mail. Mogą zawierać informację, której umiejętności lub kamienia milowego dotyczy zdarzenie, oraz czy profil jest profilem ciąży, czy dziecka. Nie zawierają twoich dzienników, pomiarów, notatek ani zdjęć. Aplikacja nie używa do tego plików cookie.",
-    "40": "Strona internetowa nie używa plików cookie i niczego nie zapisuje na twoim urządzeniu.",
+    "40": "Strona internetowa nie używa plików cookie i niczego nie zapisuje na twoim urządzeniu. PostHog, hostowany w Unii Europejskiej, zlicza wizyty na stronie bez użycia plików cookie. Aby policzyć unikalnych odwiedzających, jego serwery łączą adres IP i dane przeglądarki z tajną wartością zmieniającą się codziennie i przekształcają je w nieodwracalny kod. Kodu nie można przekształcić z powrotem w adres IP, a wizyt z różnych dni nie można ze sobą powiązać.",
     "41": "Powiadomienia",
     "42": "Przypomnienia o wizytach i cotygodniowych misjach są planowane na twoim telefonie. Możesz je wyłączyć w aplikacji lub w ustawieniach telefonu.",
     "43": "Gdzie przechowujemy twoje dane",

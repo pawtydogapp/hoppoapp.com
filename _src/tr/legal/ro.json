@@ -49,7 +49,7 @@
     "37": "Cumperi fără un cont Hoppo. Nu legăm comanda ta de contul tău sau de profilurile copiilor tăi și nu folosim detaliile comenzii tale pentru publicitate. Păstrăm evidențele comenzilor atât timp cât cer legislația fiscală și cea contabilă, iar apoi le ștergem.",
     "38": "Statistici de utilizare",
     "39": "Colectăm statistici de utilizare prin PostHog, găzduit în Uniunea Europeană. De exemplu, numărăm ce ecrane sunt deschise și câte misiuni sunt salvate. Aceste evenimente sunt legate de un număr de cont aleatoriu, niciodată de numele sau de adresa ta de e-mail. Ele pot include abilitatea sau reperul la care se referă un eveniment și dacă un profil este de sarcină sau de copil. Ele nu includ jurnalele, măsurătorile, notițele sau fotografiile tale. Aplicația nu folosește cookie-uri pentru aceasta.",
-    "40": "Site-ul nu folosește cookie-uri și nu stochează nimic pe dispozitivul tău.",
+    "40": "Site-ul nu folosește cookie-uri și nu stochează nimic pe dispozitivul tău. PostHog, găzduit în Uniunea Europeană, numără vizitele pe site fără cookie-uri. Pentru a număra vizitatorii unici, serverele sale combină adresa IP și datele browserului cu o valoare secretă care se schimbă zilnic și le transformă într-un cod ireversibil. Codul nu poate fi transformat înapoi într-o adresă IP, iar vizitele din zile diferite nu pot fi asociate între ele.",
     "41": "Notificări",
     "42": "Mementourile pentru programări și pentru misiunile săptămânale sunt programate pe telefonul tău. Le poți dezactiva în aplicație sau în setările telefonului.",
     "43": "Unde sunt stocate datele tale",

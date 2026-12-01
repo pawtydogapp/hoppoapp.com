@@ -49,7 +49,7 @@
     "37": "Je koopt zonder Hoppo-account. Wij koppelen je bestelling niet aan je account of aan de profielen van je kinderen, en wij gebruiken je bestelgegevens niet voor advertenties. Wij bewaren de gegevens van bestellingen zo lang als belasting- en boekhoudwetgeving vereist en verwijderen ze daarna.",
     "38": "Gebruiksstatistieken",
     "39": "Wij verzamelen gebruiksstatistieken via PostHog, gehost in de Europese Unie. Wij tellen bijvoorbeeld welke schermen worden geopend en hoeveel missies worden opgeslagen. Deze gebeurtenissen zijn gekoppeld aan een willekeurig accountnummer, nooit aan je naam of e-mailadres. Ze kunnen vermelden over welke vaardigheid of mijlpaal een gebeurtenis gaat en of een profiel een zwangerschap of een kind is. Ze omvatten je logboeken, metingen, notities of foto's niet. De app gebruikt hiervoor geen cookies.",
-    "40": "De website gebruikt geen cookies en slaat niets op je apparaat op.",
+    "40": "De website gebruikt geen cookies en slaat niets op je apparaat op. PostHog, gehost in de Europese Unie, telt bezoeken aan de website zonder cookies. Om unieke bezoekers te tellen combineren de servers het IP-adres en de browsergegevens met een geheime waarde die elke dag verandert, en zetten ze om in een onomkeerbare code. Uit deze code kan het IP-adres niet worden herleid, en bezoeken op verschillende dagen kunnen niet aan elkaar worden gekoppeld.",
     "41": "Meldingen",
     "42": "Herinneringen voor afspraken en wekelijkse missies worden op je telefoon ingepland. Je kunt ze uitzetten in de app of in de instellingen van je telefoon.",
     "43": "Waar je gegevens worden opgeslagen",

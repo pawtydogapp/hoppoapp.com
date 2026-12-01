@@ -49,7 +49,7 @@
     "37": "Fazes a compra sem uma conta Hoppo. Não associamos a tua encomenda à tua conta nem aos perfis das tuas crianças e não usamos os dados da tua encomenda para publicidade. Guardamos os registos das encomendas durante o tempo que a lei fiscal e contabilística exigir e eliminamo-los depois.",
     "38": "Estatísticas de utilização",
     "39": "Recolhemos estatísticas de utilização através da PostHog, alojada na União Europeia. Por exemplo, contamos que ecrãs são abertos e quantas missões são guardadas. Estes eventos estão ligados a um número de conta aleatório, nunca ao teu nome ou endereço de email. Podem incluir a que competência ou marco diz respeito um evento e se um perfil é de gravidez ou de uma criança. Não incluem os teus registos, medições, notas nem fotos. A app não usa cookies para isto.",
-    "40": "O site não usa cookies e não guarda nada no teu dispositivo.",
+    "40": "O site não usa cookies e não guarda nada no teu dispositivo. O PostHog, alojado na União Europeia, conta as visitas ao site sem utilizar cookies. Para contar visitantes únicos, os seus servidores combinam o endereço IP e os dados do navegador com um valor secreto que muda todos os dias e transformam-nos num código irreversível. O código não pode ser convertido de volta num endereço IP, e as visitas de dias diferentes não podem ser associadas entre si.",
     "41": "Notificações",
     "42": "Os lembretes de marcações e de missões semanais são agendados no teu telemóvel. Podes desligá-los na app ou nas definições do telemóvel.",
     "43": "Onde ficam guardados os teus dados",

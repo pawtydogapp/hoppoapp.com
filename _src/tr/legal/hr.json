@@ -49,7 +49,7 @@
     "37": "Kupuješ bez Hoppo računa. Tvoju narudžbu ne povezujemo s tvojim računom ni s profilima tvoje djece, a podatke o tvojoj narudžbi ne koristimo za oglašavanje. Evidencije o narudžbama čuvamo onoliko dugo koliko to zahtijevaju porezni i računovodstveni propisi, a nakon toga ih brišemo.",
     "38": "Statistika korištenja",
     "39": "Statistiku korištenja prikupljamo putem PostHoga, smještenog u Europskoj uniji. Na primjer, brojimo koji se zasloni otvaraju i koliko se misija sprema. Ti su događaji povezani s nasumičnim brojem računa, nikad s tvojim imenom ili e-mail adresom. Mogu uključivati na koju se vještinu ili miljokaz događaj odnosi i je li profil trudnoća ili dijete. Ne uključuju tvoje dnevnike, mjere, bilješke ni fotografije. Aplikacija za to ne koristi kolačiće.",
-    "40": "Web stranica ne koristi kolačiće i ne pohranjuje ništa na tvom uređaju.",
+    "40": "Web stranica ne koristi kolačiće i ne pohranjuje ništa na tvom uređaju. PostHog, hostiran u Europskoj uniji, broji posjete web stranici bez kolačića. Za brojanje jedinstvenih posjetitelja njegovi poslužitelji spajaju IP adresu i podatke o pregledniku s tajnom vrijednošću koja se mijenja svaki dan i pretvaraju ih u nepovratni kod. Kod se ne može pretvoriti natrag u IP adresu, a posjeti iz različitih dana ne mogu se povezati.",
     "41": "Obavijesti",
     "42": "Podsjetnici za termine i tjedne misije zakazuju se na tvom telefonu. Možeš ih isključiti u aplikaciji ili u postavkama telefona.",
     "43": "Gdje se pohranjuju tvoji podaci",

@@ -49,7 +49,7 @@
     "37": "Nakupuješ brez računa Hoppo. Naročila ne povezujemo s tvojim računom ali s profili tvojih otrok in podatkov o naročilu ne uporabljamo za oglaševanje. Evidence o naročilih hranimo tako dolgo, kot zahteva davčna in računovodska zakonodaja, nato jih izbrišemo.",
     "38": "Statistika uporabe",
     "39": "Statistiko uporabe zbiramo prek PostHog, ki gostuje v Evropski uniji. Na primer štejemo, kateri zasloni so odprti in koliko nalog je shranjenih. Ti dogodki so povezani z naključno številko računa, nikoli z tvojim imenom ali e-naslovom. Lahko vključujejo, na katero veščino ali mejnik se dogodek nanaša in ali je profil nosečnost ali otrok. Ne vključujejo tvojih dnevnikov, meritev, zapiskov ali fotografij. Aplikacija za to ne uporablja piškotkov.",
-    "40": "Spletna stran ne uporablja piškotkov in na tvoji napravi ničesar ne shranjuje.",
+    "40": "Spletna stran ne uporablja piškotkov in na tvoji napravi ničesar ne shranjuje. PostHog, gostovan v Evropski uniji, šteje obiske spletne strani brez piškotkov. Za štetje enoličnih obiskovalcev njegovi strežniki združijo naslov IP in podatke o brskalniku s skrivno vrednostjo, ki se spremeni vsak dan, in jih pretvorijo v nepovratno kodo. Kode ni mogoče pretvoriti nazaj v naslov IP, obiskov v različnih dneh pa ni mogoče povezati med seboj.",
     "41": "Obvestila",
     "42": "Opomniki za termine in tedenske naloge so načrtovani na tvojem telefonu. Izklopiš jih lahko v aplikaciji ali v nastavitvah telefona.",
     "43": "Kje so shranjeni tvoji podatki",
