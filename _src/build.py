@@ -63,6 +63,7 @@ BLOG_LIVE = [b for b in BLOG if os.path.exists(os.path.join(SRC, 'lang', 'en', '
 GROUPS = [('Pregnancy and newborn', 'blog_group_1'), ('Baby', 'blog_group_2'), ('Toddler and preschool', 'blog_group_3'), ('School age', 'blog_group_5'), ('Family life', 'blog_group_4')]
 SELLER = cfg.get('seller', {})
 SELLER_READY = bool(cfg.get('shop_terms_live')) and all(SELLER.get(k) for k in ('name', 'address', 'country'))  # set shop_terms_live true in config.json when the shop goes live
+GUIDE_LINKS = json.loads(rd('guide_links.json'))   # per guide: related guides, blog articles, sources with links
 PAGES = [p for p in cfg['pages'] if p.get('when') != 'seller' or SELLER_READY] + ([{'path': 'blog.html', 'kind': 'page', 'lastmod': max(b['date'] for b in BLOG_LIVE), 'priority': '0.8'}] if BLOG_LIVE else []) + [
     {'path': f"blog/{b['slug']}.html", 'kind': 'post', 'lastmod': b['date'], 'date': b['date'], 'priority': '0.8'} for b in BLOG_LIVE] + [
     {'path': f"guides/{g['slug']}.html", 'kind': 'guide', 'lastmod': g['date'], 'priority': '0.8'}
@@ -322,8 +323,14 @@ def build_lang(lang):
             urgent_block = (f'<div class="urgent"><h2>{chrome["guide_urgent"]}</h2>\n<ul>\n{li(b["urgent"])}</ul>\n'
                             f'<p class="note">{chrome["guide_urgent_note"]}</p></div>\n\n') if b.get('urgent') else ''
             stage_name = chrome.get('stage_' + g['stage']) or esc(stages[g['stage']]['name'])
+            gl = GUIDE_LINKS[g['slug']]
+            gt = lambda s: esc(gapp[next(x['id'] for x in gshared if x['slug'] == s)]['title'])
+            links_block = (f'<h2>{chrome["guide_related"]}</h2>\n<ul>\n' + ''.join(f'<li><a href="/guides/{s}.html">{gt(s)}</a></li>\n' for s in gl['related']) + '</ul>\n\n')
+            posts = [s for s in gl['blog'] if s in bmeta]
+            if posts: links_block += f'<h2>{chrome["home_blog_title"]}</h2>\n<ul>\n' + ''.join(f'<li><a href="/blog/{s}.html">{esc(bmeta[s]["headline"])}</a></li>\n' for s in posts) + '</ul>\n\n'
+            links_block += f'<h2>{chrome["guide_sources"]}</h2>\n<ul class="sources">\n' + ''.join(f'<li><a href="{esc(h)}">{esc(t)}</a></li>\n' for t, h in gl['sources']) + '</ul>\n'
             v = dict(chrome, n=esc(b['title']), intro=esc(b['intro']), common=li(b['common']), helps=li(b['helps']),
-                     help_block=help_block, urgent_block=urgent_block, stage_name=stage_name, stores=stores)
+                     help_block=help_block, urgent_block=urgent_block, stage_name=stage_name, stores=stores, links_block=links_block)
             main = render(T['guide'], v, path)
             head = t.get('title') or b['title']
             title = seo_title(head, chrome['title_suffix']) + chrome['title_suffix']; desc = trim_desc(t.get('description') or short_desc(b['intro'] if len(b['intro']) >= 100 else (b['intro'] + ' ' + ' '.join(b['common']))))

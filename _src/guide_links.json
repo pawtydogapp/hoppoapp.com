@@ -1,0 +1,996 @@
+{
+ "crying": {
+  "related": [
+   "spitting-up",
+   "baby-sleep",
+   "parent-tired"
+  ],
+  "blog": [
+   "formula-and-toddler-milk"
+  ],
+  "sources": [
+   [
+    "NHS: Colic",
+    "https://www.nhs.uk/conditions/colic/"
+   ],
+   [
+    "NHS: Soothing a crying baby",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/"
+   ]
+  ]
+ },
+ "spitting-up": {
+  "related": [
+   "crying",
+   "enough-milk",
+   "baby-poo"
+  ],
+  "blog": [
+   "formula-and-toddler-milk"
+  ],
+  "sources": [
+   [
+    "NHS: Reflux in babies",
+    "https://www.nhs.uk/conditions/reflux-in-babies/"
+   ]
+  ]
+ },
+ "safe-sleep": {
+  "related": [
+   "baby-sleep",
+   "home-safety",
+   "parent-tired"
+  ],
+  "blog": [
+   "baby-sleep-by-age",
+   "newborn-shopping-list"
+  ],
+  "sources": [
+   [
+    "NHS: Sudden infant death syndrome (SIDS)",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): How to keep your sleeping baby safe",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx"
+   ],
+   [
+    "The Lullaby Trust: Co-sleeping",
+    "https://www.lullabytrust.org.uk/baby-safety/safer-sleep-information/co-sleeping/"
+   ]
+  ]
+ },
+ "baby-sleep": {
+  "related": [
+   "safe-sleep",
+   "crying",
+   "toddler-sleep"
+  ],
+  "blog": [
+   "baby-sleep-by-age",
+   "partner-support-mental-load"
+  ],
+  "sources": [
+   [
+    "NHS: Helping your baby to sleep",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/"
+   ],
+   [
+    "World Health Organization (WHO): To grow up healthy, children need to sit less and play more",
+    "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+   ]
+  ]
+ },
+ "teething": {
+  "related": [
+   "teeth-care",
+   "fever",
+   "crying"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Baby teething symptoms",
+    "https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/"
+   ],
+   [
+    "NHS: Tips for helping your teething baby",
+    "https://www.nhs.uk/baby/babys-development/teething/tips-for-helping-your-teething-baby/"
+   ]
+  ]
+ },
+ "first-foods": {
+  "related": [
+   "choking",
+   "picky-eating",
+   "constipation"
+  ],
+  "blog": [
+   "baby-sleep-by-age",
+   "sensory-play-by-age"
+  ],
+  "sources": [
+   [
+    "World Health Organization (WHO): Infant and young child feeding",
+    "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
+   ],
+   [
+    "NHS: Your baby's first solid foods",
+    "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/"
+   ]
+  ]
+ },
+ "fever": {
+  "related": [
+   "colds",
+   "teething",
+   "jaundice"
+  ],
+  "blog": [
+   "baby-sleep-by-age"
+  ],
+  "sources": [
+   [
+    "NHS: High temperature (fever) in children",
+    "https://www.nhs.uk/symptoms/fever-in-children/"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Fever, when to call the pediatrician",
+    "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx"
+   ]
+  ]
+ },
+ "tantrums": {
+  "related": [
+   "biting",
+   "toddler-sleep",
+   "parent-tired"
+  ],
+  "blog": [
+   "toddler-behaviour-gentle-or-firm",
+   "toddler-daily-routine-chart"
+  ],
+  "sources": [
+   [
+    "NHS: Temper tantrums",
+    "https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/"
+   ]
+  ]
+ },
+ "picky-eating": {
+  "related": [
+   "first-foods",
+   "constipation",
+   "lunchbox"
+  ],
+  "blog": [
+   "picky-eating-lunchbox-family-meals"
+  ],
+  "sources": [
+   [
+    "NHS: Fussy eaters",
+    "https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/"
+   ]
+  ]
+ },
+ "talking": {
+  "related": [
+   "screens",
+   "tantrums",
+   "reading"
+  ],
+  "blog": [
+   "baby-milestones-month-by-month"
+  ],
+  "sources": [
+   [
+    "NHS: Help your baby learn to talk",
+    "https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/"
+   ],
+   [
+    "Centers for Disease Control and Prevention (CDC): Milestones by age",
+    "https://www.cdc.gov/act-early/milestones/index.html"
+   ]
+  ]
+ },
+ "potty": {
+  "related": [
+   "constipation",
+   "bedwetting",
+   "tantrums"
+  ],
+  "blog": [
+   "toddler-and-newborn"
+  ],
+  "sources": [
+   [
+    "Nemours KidsHealth: Potty training",
+    "https://www.nemours.org/kidshealth/parents/articles/toilet-teaching.html"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Create a potty training plan for your child",
+    "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Creating-a-Toilet-Training-Plan.aspx"
+   ]
+  ]
+ },
+ "screens": {
+  "related": [
+   "talking",
+   "toddler-sleep",
+   "active"
+  ],
+  "blog": [
+   "screen-time-first-phone",
+   "sensory-play-by-age"
+  ],
+  "sources": [
+   [
+    "World Health Organization (WHO): To grow up healthy, children need to sit less and play more",
+    "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+   ]
+  ]
+ },
+ "low-mood": {
+  "related": [
+   "parent-anxiety",
+   "parent-tired",
+   "parent-couple"
+  ],
+  "blog": [
+   "partner-support-mental-load",
+   "newborn-visitors-grandparents"
+  ],
+  "sources": [
+   [
+    "NHS: Postnatal depression",
+    "https://www.nhs.uk/mental-health/conditions/postnatal-depression/"
+   ],
+   [
+    "World Health Organization (WHO): Perinatal mental health",
+    "https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health"
+   ]
+  ]
+ },
+ "morning-sickness": {
+  "related": [
+   "foods-avoid",
+   "preg-sleep",
+   "preg-exercise"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Vomiting and morning sickness",
+    "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+   ]
+  ]
+ },
+ "preg-sleep": {
+  "related": [
+   "movements",
+   "morning-sickness",
+   "preg-exercise"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Tiredness and sleep problems",
+    "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+   ]
+  ]
+ },
+ "movements": {
+  "related": [
+   "labour-signs",
+   "preg-sleep",
+   "hospital-bag"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Your baby's movements",
+    "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+   ]
+  ]
+ },
+ "hospital-bag": {
+  "related": [
+   "labour-signs",
+   "safe-sleep",
+   "enough-milk"
+  ],
+  "blog": [
+   "newborn-shopping-list"
+  ],
+  "sources": [
+   [
+    "NHS: Hospital bag checklist",
+    "https://www.nhs.uk/best-start-in-life/pregnancy/preparing-for-labour-and-birth/hospital-bag-checklist/"
+   ]
+  ]
+ },
+ "labour-signs": {
+  "related": [
+   "hospital-bag",
+   "movements",
+   "parent-body"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Signs that labour has begun",
+    "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+   ],
+   [
+    "NHS: Premature labour and birth",
+    "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+   ]
+  ]
+ },
+ "crawling": {
+  "related": [
+   "home-safety",
+   "talking",
+   "safe-sleep"
+  ],
+  "blog": [
+   "baby-milestones-month-by-month"
+  ],
+  "sources": [
+   [
+    "World Health Organization (WHO): Windows of achievement for 6 motor milestones",
+    "https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/motor-development-milestones/mm_windows_table.pdf"
+   ],
+   [
+    "Centers for Disease Control and Prevention (CDC): Milestones by age",
+    "https://www.cdc.gov/act-early/milestones/index.html"
+   ]
+  ]
+ },
+ "colds": {
+  "related": [
+   "fever",
+   "daycare",
+   "first-foods"
+  ],
+  "blog": [
+   "back-to-work-childcare",
+   "newborn-visitors-grandparents"
+  ],
+  "sources": [
+   [
+    "NHS: Common cold",
+    "https://www.nhs.uk/conditions/common-cold/"
+   ],
+   [
+    "NHS: Bronchiolitis",
+    "https://www.nhs.uk/conditions/bronchiolitis/"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Children and colds",
+    "https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/pages/Children-and-Colds.aspx"
+   ]
+  ]
+ },
+ "nappy-rash": {
+  "related": [
+   "baby-poo",
+   "constipation",
+   "teething"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Nappy rash",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/"
+   ]
+  ]
+ },
+ "constipation": {
+  "related": [
+   "baby-poo",
+   "potty",
+   "first-foods"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Constipation in children",
+    "https://www.nhs.uk/baby/health/constipation-in-children/"
+   ]
+  ]
+ },
+ "teeth-care": {
+  "related": [
+   "teething",
+   "head-bump",
+   "lunchbox"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Looking after your baby's teeth",
+    "https://www.nhs.uk/baby/babys-development/teething/looking-after-your-babys-teeth/"
+   ],
+   [
+    "NHS: Children's teeth",
+    "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
+   ]
+  ]
+ },
+ "head-bump": {
+  "related": [
+   "home-safety",
+   "crawling",
+   "choking"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Head injury and concussion",
+    "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+   ]
+  ]
+ },
+ "foods-avoid": {
+  "related": [
+   "morning-sickness",
+   "preg-exercise",
+   "first-foods"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Foods to avoid in pregnancy",
+    "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+   ]
+  ]
+ },
+ "preg-exercise": {
+  "related": [
+   "preg-sleep",
+   "foods-avoid",
+   "parent-body"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Exercise in pregnancy",
+    "https://www.nhs.uk/pregnancy/keeping-well/exercise/"
+   ]
+  ]
+ },
+ "enough-milk": {
+  "related": [
+   "jaundice",
+   "baby-poo",
+   "spitting-up"
+  ],
+  "blog": [
+   "formula-and-toddler-milk"
+  ],
+  "sources": [
+   [
+    "NHS: Breastfeeding, is my baby getting enough milk?",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/"
+   ]
+  ]
+ },
+ "jaundice": {
+  "related": [
+   "enough-milk",
+   "baby-poo",
+   "fever"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Jaundice in babies",
+    "https://www.nhs.uk/conditions/jaundice-in-babies/"
+   ]
+  ]
+ },
+ "baby-poo": {
+  "related": [
+   "constipation",
+   "nappy-rash",
+   "enough-milk"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: How to change your baby's nappy",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/"
+   ]
+  ]
+ },
+ "choking": {
+  "related": [
+   "first-foods",
+   "home-safety",
+   "head-bump"
+  ],
+  "blog": [
+   "sensory-play-by-age",
+   "toddler-and-newborn"
+  ],
+  "sources": [
+   [
+    "NHS: How to stop a child from choking",
+    "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
+   ],
+   [
+    "NHS: How to resuscitate a child",
+    "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-resuscitate-a-child/"
+   ]
+  ]
+ },
+ "home-safety": {
+  "related": [
+   "choking",
+   "head-bump",
+   "safe-sleep"
+  ],
+  "blog": [
+   "sensory-play-by-age",
+   "toddler-and-newborn"
+  ],
+  "sources": [
+   [
+    "NHS: Baby and toddler safety",
+    "https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/"
+   ]
+  ]
+ },
+ "sun-safety": {
+  "related": [
+   "fever",
+   "home-safety",
+   "active"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Keeping your baby safe in the sun",
+    "https://www.nhs.uk/baby/first-aid-and-safety/safety/safety-in-the-sun/"
+   ],
+   [
+    "NHS: Sunscreen and sun safety",
+    "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
+   ]
+  ]
+ },
+ "toddler-sleep": {
+  "related": [
+   "baby-sleep",
+   "tantrums",
+   "sleep-school"
+  ],
+  "blog": [
+   "baby-sleep-by-age",
+   "toddler-daily-routine-chart"
+  ],
+  "sources": [
+   [
+    "World Health Organization (WHO): To grow up healthy, children need to sit less and play more",
+    "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+   ],
+   [
+    "Nemours KidsHealth: Toddler sleep, 1 to 2 years",
+    "https://www.nemours.org/kidshealth/parents/articles/sleep12yr.html"
+   ],
+   [
+    "NHS: Night terrors and nightmares",
+    "https://www.nhs.uk/conditions/night-terrors/"
+   ]
+  ]
+ },
+ "daycare": {
+  "related": [
+   "colds",
+   "parent-work",
+   "biting"
+  ],
+  "blog": [
+   "back-to-work-childcare",
+   "toddler-daily-routine-chart"
+  ],
+  "sources": [
+   [
+    "NHS: Separation anxiety",
+    "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Making baby drop-off at child care easier",
+    "https://www.healthychildren.org/English/family-life/work-and-child-care/Pages/making-baby-drop-off-at-child-care-easier.aspx"
+   ]
+  ]
+ },
+ "biting": {
+  "related": [
+   "tantrums",
+   "daycare",
+   "teething"
+  ],
+  "blog": [
+   "toddler-behaviour-gentle-or-firm"
+  ],
+  "sources": [
+   [
+    "Nemours KidsHealth: Biting",
+    "https://www.nemours.org/kidshealth/parents/articles/stop-biting.html"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): 10 tips to prevent aggressive behavior in young children",
+    "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Aggressive-Behavior.aspx"
+   ]
+  ]
+ },
+ "parent-tired": {
+  "related": [
+   "low-mood",
+   "baby-sleep",
+   "parent-couple"
+  ],
+  "blog": [
+   "partner-support-mental-load",
+   "starting-school-homework"
+  ],
+  "sources": [
+   [
+    "NHS: Sleep and tiredness after having a baby",
+    "https://www.nhs.uk/baby/support-and-services/sleep-and-tiredness-after-having-a-baby/"
+   ]
+  ]
+ },
+ "parent-anxiety": {
+  "related": [
+   "low-mood",
+   "parent-tired",
+   "worries"
+  ],
+  "blog": [
+   "school-age-anxiety-big-feelings"
+  ],
+  "sources": [
+   [
+    "NHS: Mental health in pregnancy",
+    "https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/mental-health/"
+   ],
+   [
+    "NHS: Panic disorder",
+    "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
+   ],
+   [
+    "World Health Organization (WHO): Perinatal mental health",
+    "https://www.who.int/teams/mental-health-and-substance-use/promotion-prevention/perinatal-mental-health"
+   ]
+  ]
+ },
+ "parent-body": {
+  "related": [
+   "low-mood",
+   "parent-tired",
+   "preg-exercise"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Your post-pregnancy body",
+    "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/"
+   ],
+   [
+    "NHS: Your body after the birth",
+    "https://www.nhs.uk/pregnancy/labour-and-birth/your-body/"
+   ]
+  ]
+ },
+ "parent-couple": {
+  "related": [
+   "parent-tired",
+   "low-mood",
+   "parent-work"
+  ],
+  "blog": [
+   "partner-support-mental-load"
+  ],
+  "sources": [
+   [
+    "NHS: Relationships after having a baby",
+    "https://www.nhs.uk/baby/support-and-services/relationships-after-having-a-baby/"
+   ]
+  ]
+ },
+ "parent-work": {
+  "related": [
+   "daycare",
+   "parent-tired",
+   "enough-milk"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Breastfeeding and going back to work",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/back-to-work/"
+   ]
+  ]
+ },
+ "starting-school": {
+  "related": [
+   "worries",
+   "homework",
+   "head-lice"
+  ],
+  "blog": [
+   "picky-eating-lunchbox-family-meals",
+   "starting-school-homework"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): Back to school tips",
+    "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): School avoidance, tips for concerned parents",
+    "https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx"
+   ]
+  ]
+ },
+ "homework": {
+  "related": [
+   "reading",
+   "sleep-school",
+   "screens-school"
+  ],
+  "blog": [
+   "starting-school-homework"
+  ],
+  "sources": [
+   [
+    "Nemours KidsHealth: Top 10 homework tips",
+    "https://www.nemours.org/kidshealth/parents/articles/homework.html"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Back to school tips",
+    "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx"
+   ]
+  ]
+ },
+ "reading": {
+  "related": [
+   "homework",
+   "talking",
+   "starting-school"
+  ],
+  "blog": [
+   "school-age-sleep-bedwetting",
+   "starting-school-homework"
+  ],
+  "sources": [
+   [
+    "NHS: Dyslexia in children",
+    "https://www.nhs.uk/conditions/dyslexia-in-children/"
+   ],
+   [
+    "Nemours KidsHealth: Understanding dyslexia",
+    "https://www.nemours.org/kidshealth/parents/articles/dyslexia.html"
+   ]
+  ]
+ },
+ "bedwetting": {
+  "related": [
+   "constipation",
+   "sleep-school",
+   "worries"
+  ],
+  "blog": [
+   "school-age-sleep-bedwetting"
+  ],
+  "sources": [
+   [
+    "NHS: Bedwetting in children",
+    "https://www.nhs.uk/symptoms/bedwetting/"
+   ]
+  ]
+ },
+ "head-lice": {
+  "related": [
+   "starting-school",
+   "daycare",
+   "friends-bullying"
+  ],
+  "blog": [],
+  "sources": [
+   [
+    "NHS: Head lice and nits",
+    "https://www.nhs.uk/conditions/head-lice-and-nits/"
+   ]
+  ]
+ },
+ "sleep-school": {
+  "related": [
+   "screens-school",
+   "bedwetting",
+   "worries"
+  ],
+  "blog": [
+   "school-age-sleep-bedwetting",
+   "screen-time-first-phone"
+  ],
+  "sources": [
+   [
+    "Nemours KidsHealth: Kids and sleep, hours by age",
+    "https://www.nemours.org/kidshealth/parents/articles/sleep.html"
+   ],
+   [
+    "American Academy of Pediatrics (AAP): Healthy sleep habits",
+    "https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx"
+   ]
+  ]
+ },
+ "screens-school": {
+  "related": [
+   "online-safety",
+   "sleep-school",
+   "active"
+  ],
+  "blog": [
+   "screen-time-first-phone",
+   "school-age-sleep-bedwetting"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): How to make a family media plan",
+    "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx"
+   ]
+  ]
+ },
+ "online-safety": {
+  "related": [
+   "screens-school",
+   "friends-bullying",
+   "worries"
+  ],
+  "blog": [
+   "screen-time-first-phone",
+   "friendships-fall-outs-bullying"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): Helping kids thrive in a digital world",
+    "https://www.healthychildren.org/English/family-life/Media/Pages/Helping-Kids-Thrive-in-a-Digital-World-AAP-Policy-Explained.aspx"
+   ],
+   [
+    "World Health Organization (WHO) Europe: 1 in 6 school-aged children experiences cyberbullying",
+    "https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study"
+   ]
+  ]
+ },
+ "friends-bullying": {
+  "related": [
+   "worries",
+   "online-safety",
+   "starting-school"
+  ],
+  "blog": [
+   "friendships-fall-outs-bullying",
+   "screen-time-first-phone"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): Why bullying hurts all children and what parents can do",
+    "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Bullying-Its-Not-Ok.aspx"
+   ]
+  ]
+ },
+ "worries": {
+  "related": [
+   "friends-bullying",
+   "sleep-school",
+   "puberty"
+  ],
+  "blog": [
+   "school-age-anxiety-big-feelings",
+   "friendships-fall-outs-bullying"
+  ],
+  "sources": [
+   [
+    "NHS: Anxiety in children",
+    "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/"
+   ]
+  ]
+ },
+ "lying": {
+  "related": [
+   "pocket-money-guide",
+   "friends-bullying",
+   "worries"
+  ],
+  "blog": [
+   "school-age-anxiety-big-feelings",
+   "siblings-fights-fair-rules"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): When children lie, what parents can do",
+    "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/pages/When-Children-Lie.aspx"
+   ]
+  ]
+ },
+ "pocket-money-guide": {
+  "related": [
+   "lying",
+   "homework",
+   "online-safety"
+  ],
+  "blog": [
+   "siblings-fights-fair-rules"
+  ],
+  "sources": [
+   [
+    "American Academy of Pediatrics (AAP): Kids and money, help your child learn good financial habits",
+    "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Money-Matters-Helping-Your-Kids-Create-Good-Habits.aspx"
+   ]
+  ]
+ },
+ "lunchbox": {
+  "related": [
+   "picky-eating",
+   "active",
+   "constipation"
+  ],
+  "blog": [
+   "picky-eating-lunchbox-family-meals"
+  ],
+  "sources": [
+   [
+    "NHS: Lunchbox ideas and recipes",
+    "https://www.nhs.uk/healthier-families/recipes/healthier-lunchboxes/"
+   ],
+   [
+    "World Health Organization (WHO): Healthy diet",
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+   ]
+  ]
+ },
+ "active": {
+  "related": [
+   "screens-school",
+   "sleep-school",
+   "sun-safety"
+  ],
+  "blog": [
+   "screen-time-first-phone"
+  ],
+  "sources": [
+   [
+    "World Health Organization (WHO): Guidelines on physical activity and sedentary behaviour",
+    "https://www.who.int/publications/i/item/9789240015128"
+   ],
+   [
+    "NHS: Physical activity guidelines for children and young people",
+    "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/"
+   ]
+  ]
+ },
+ "puberty": {
+  "related": [
+   "worries",
+   "online-safety",
+   "friends-bullying"
+  ],
+  "blog": [
+   "puberty-body-talk-ages-8-to-10"
+  ],
+  "sources": [
+   [
+    "NHS: Early or delayed puberty",
+    "https://www.nhs.uk/conditions/early-or-delayed-puberty/"
+   ],
+   [
+    "Nemours KidsHealth: Understanding puberty",
+    "https://www.nemours.org/kidshealth/parents/articles/understanding-puberty.html"
+   ]
+  ]
+ }
+}
