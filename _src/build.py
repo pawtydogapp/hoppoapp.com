@@ -234,9 +234,9 @@ def build_lang(lang):
     gtext = js(L + 'guides.json') if os.path.exists(os.path.join(SRC, L + 'guides.json')) else {}
     posts = blog_posts(lang)
     gapp, stages = load_app(lang); gshared = js('guides.json')
-    stores_v = dict(chrome, ios_id='', play_id='')
+    stores_v = dict(chrome, ios_id='', play_id='', appstore_url=cfg['appstore_url'], play_url=cfg['play_url'])
     stores = render(T['stores'], stores_v, 'stores')
-    stores_hero = render(T['stores'], dict(chrome, ios_id=' id="get-ios"', play_id=' id="get-android"'), 'stores')
+    stores_hero = render(T['stores'], dict(stores_v, ios_id=' id="get-ios"', play_id=' id="get-android"'), 'stores')
     css = f'<style>{CSS}</style>' if CSS_MODE == 'inline' else f'<link rel="stylesheet" href="/assets/site.css?v={h8(CSS)}">'
     jsx = f'<script>{JS}</script>' if CSS_MODE == 'inline' else f'<script src="/assets/site.js?v={h8(JS)}"></script>'
     written = []
@@ -340,6 +340,9 @@ def build_lang(lang):
             main = render(body, dict(chrome, **page_vars) if path in SHARED else page_vars, path)
             title = m['title'].replace('{guide_count}', str(len(gshared))); desc = trim_desc(m['description'].replace('{guide_count}', str(len(gshared))))
             ld = article_ld(m['headline'], desc, u, pg['date']) if pg.get('ld') == 'article' else m.get('ld')
+            if ld and '"SoftwareApplication"' in ld:
+                d = json.loads(ld); d['downloadUrl'] = cfg['appstore_url']; d['sameAs'] = [cfg['appstore_url']]
+                ld = json.dumps(d, ensure_ascii=False)
             if not ld and not pg.get('noindex') and path != 'index.html': ld = page_ld(lang, path, title, desc, u, chrome['nav_home'], chrome['title_suffix'])
         touch(lang, pg, u, title + '\n' + desc + '\n' + main)
         canonical = '<meta name="robots" content="noindex">' if pg.get('noindex') else f'<link rel="canonical" href="{u}">'
@@ -389,6 +392,7 @@ def llms_txt():
          '> Hoppo is a free parenting app and website for families from pregnancy to age 10. It gives one small skill to practise each week, milestones with keepsake cards, a pregnancy view week by week, and short practical guides.', '',
          '## Main pages', '',
          f'- [Home]({dom}/): what Hoppo does and how it works',
+         f'- [Hoppo on the App Store]({cfg["appstore_url"]}): free download for iPhone and iPad',
          f'- [Guides]({dom}/guides.html): {ng} short "Is this normal?" guides covering what is common, what can help and when to talk to a doctor, midwife or health visitor',
          f'- [Blog]({dom}/blog.html): {nb} researched articles for parents, from the first weeks to age 10',
          f'- [Marketplace]({dom}/shop.html): family products from Hoppo and partner shops',
