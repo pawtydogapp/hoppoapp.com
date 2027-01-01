@@ -27,6 +27,6 @@ for f in files:
         t='/index.html' if t=='/' else t
         if not os.path.exists(R+t) and t not in ('/press-icon.png',): errs.append((r,'broken link '+h))
     for u in re.findall(r'https://hoppoapp\.com(/[^"<\s]*)',s):
-        t=u.split('#')[0]; t=t+'index.html' if t.endswith('/') else t
+        t=u.split('#')[0].split('?')[0]; t=t+'index.html' if t.endswith('/') else t
         if not os.path.exists(R+t): errs.append((r,'broken absolute '+u))
 print(len(files),'pages checked'); [print(e) for e in errs]; print('errors',len(errs))

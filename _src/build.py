@@ -78,6 +78,7 @@ BLOG_IMGS = ['book', 'steps', 'celebrate', 'words', 'peekaboo', 'pretend']
 CSS = rd('assets/site.css'); JS = rd('assets/site.js')
 SHOPJS = rd('assets/shop.js')
 def h8(s): return hashlib.md5(s.encode()).hexdigest()[:8]
+OG_V = hashlib.md5(open(os.path.join(SRC, '..', 'og-image.png'), 'rb').read()).hexdigest()[:8]    # a new share image gets a new address, so apps do not show the old one
 
 EN_CHROME = js('lang/en/chrome.json')
 EN_SHOP_UI = js('lang/en/shop_ui.json')
@@ -348,7 +349,7 @@ def build_lang(lang):
             title = m['title'].replace('{guide_count}', str(len(gshared))); desc = trim_desc(m['description'].replace('{guide_count}', str(len(gshared))))
             ld = article_ld(m['headline'], desc, u, pg['date']) if pg.get('ld') == 'article' else m.get('ld')
             if ld and '"SoftwareApplication"' in ld:
-                d = json.loads(ld); d['downloadUrl'] = cfg['appstore_url']; d['sameAs'] = [cfg['appstore_url']]
+                d = json.loads(ld); d['downloadUrl'] = cfg['appstore_url']; d['sameAs'] = [h for _, h in cfg['social']] + [cfg['appstore_url']]
                 ld = json.dumps(d, ensure_ascii=False)
             if not ld and not pg.get('noindex') and path != 'index.html': ld = page_ld(lang, path, title, desc, u, chrome['nav_home'], chrome['title_suffix'])
         touch(lang, pg, u, title + '\n' + desc + '\n' + main)
@@ -363,6 +364,7 @@ def build_lang(lang):
         v = dict(chrome, lang=lang, title=title, description=desc, url=u, canonical=canonical + alts, og_locale=(f'\n<meta property="og:locale" content="{LOCALE[lang]}">' if len(LANGS) > 1 else ''),
                  css=css, posthog=T['posthog'], ld=(f'<script type="application/ld+json">{ld}</script>\n' if ld else ''),
                  main=main, js=jsx, boot=boot,
+                 og_v=OG_V, social=''.join(f'<a href="{esc(h)}" rel="noopener me">{esc(t)}</a>' for t, h in cfg['social']),
                  cta='' if (path in NOCTA or pg['kind'] == 'page' and path in ('404.html',)) else render(T['cta'], dict(chrome, stores=stores), 'cta'))
         out = localize_links(render(T['base'], v, path), lang)
         out = out.replace('@@LANGSWITCH@@', lang_switch(lang, path, chrome)).replace('@@LANGFOOT@@', lang_footer(lang, path))

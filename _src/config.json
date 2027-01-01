@@ -140,6 +140,11 @@
  },
  "appstore_url": "https://apps.apple.com/app/id6829464145",
  "play_url": "https://play.google.com/store/apps/details?id=com.hoppo",
+ "social": [
+  ["Instagram", "https://www.instagram.com/hoppo_app"],
+  ["TikTok", "https://www.tiktok.com/@hoppo_app"],
+  ["YouTube", "https://www.youtube.com/@hoppo_app"]
+ ],
  "indexnow_key": "f24d4f586f6a6b10519de67e90a5cc28",
  "google_verification": "",
  "bing_verification": "",
