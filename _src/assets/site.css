@@ -264,6 +264,7 @@ footer .soc a{font-weight:700}
 footer .langrow{display:flex;flex-wrap:wrap;gap:3px 14px;max-width:1240px;margin:0 auto;padding:0 32px 8px;font-size:13px;line-height:1.9}
 footer .langrow a{margin:0;white-space:nowrap}footer .langrow a[aria-current]{color:#2B2340;font-weight:800;text-decoration:underline;text-decoration-thickness:2px}
 .imprint{max-width:1240px;margin:0 auto;padding:0 32px 18px;color:#857C9C;font-size:12.5px;line-height:1.7}
+.imprint .sib{margin-top:6px}.imprint .sib a{color:#4F3A93;font-weight:700}
 .legalrow{display:none}
 .stagesub{color:#5E5675;font-size:14.5px;margin:0 0 4px}
 .art{display:block;width:100%;max-width:340px;height:auto;margin:6px auto 18px;border-radius:22px}
